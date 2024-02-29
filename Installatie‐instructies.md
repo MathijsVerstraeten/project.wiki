@@ -27,3 +27,14 @@ sudo systemctl enable docker
 Om te controleren of Docker correct is geïnstalleerd, voer je het volgende commando uit om de Docker-versie te controleren:
 
 docker --version
+
+
+Docker-documentatie: De officiële Docker-documentatie bevat uitgebreide installatiehandleidingen, probleemoplossingsgidsen en veelgestelde vragen (FAQ's). Je kunt de documentatie raadplegen op de Docker-website: Docker Documentation.
+
+Docker Forums: Docker heeft actieve forums waar gebruikers vragen kunnen stellen, problemen kunnen bespreken en hulp kunnen krijgen van de community en Docker-experts. Je kunt de forums bezoeken op: Docker Forums.
+
+Stack Overflow: Stack Overflow is een populaire vraag- en antwoordwebsite voor programmeurs. Veel Docker-gerelateerde vragen en problemen worden daar besproken, en je kunt zoeken naar specifieke problemen die je tegenkomt of zelf een vraag stellen. Gebruik de tag "docker" bij het stellen van vragen.
+
+GitHub Issues: Als je een specifiek probleem ondervindt met Docker of Docker Desktop, kun je de GitHub-repository's van Docker bekijken en controleren of het probleem al is gerapporteerd in de issues-sectie. Hier kun je ook nieuwe problemen indienen als je er nog geen ziet die overeenkomt met jouw probleem. De belangrijkste repositories zijn docker/docker en docker/for-desktop.
+
+Communitykanalen: Naast de bovengenoemde bronnen zijn er ook Docker-gemeenschappen op platforms zoals Reddit, Discord en andere sociale media. Deze gemeenschappen kunnen een waardevolle bron van ondersteuning en informatie zijn.
