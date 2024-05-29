@@ -29,9 +29,10 @@ Om te controleren of Docker correct is geïnstalleerd, voer je het volgende comm
 docker --version
 
 
+
 Docker-documentatie: De officiële Docker-documentatie bevat uitgebreide installatiehandleidingen, probleemoplossingsgidsen en veelgestelde vragen (FAQ's). Je kunt de documentatie raadplegen op de Docker-website: Docker Documentation.
 
-Docker Forums: Docker heeft actieve forums waar gebruikers vragen kunnen stellen, problemen kunnen bespreken en hulp kunnen krijgen van de community en Docker-experts. Je kunt de forums bezoeken op: Docker Forums.
+Docker Forums: Docker heeft actieve forums waar gebruikers vragen kunnen stellen, problemen kunnen bespreken en hulp kunnen krijgen van de community en Docker-experts. Je kunt de forums bezoeken op: [Docker Forums](https://forums.docker.com/).
 
 Stack Overflow: Stack Overflow is een populaire vraag- en antwoordwebsite voor programmeurs. Veel Docker-gerelateerde vragen en problemen worden daar besproken, en je kunt zoeken naar specifieke problemen die je tegenkomt of zelf een vraag stellen. Gebruik de tag "docker" bij het stellen van vragen.
 
