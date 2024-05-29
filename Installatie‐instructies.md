@@ -17,13 +17,17 @@ Open een terminalvenster.
 Voer de volgende opdrachten uit om Docker te installeren:
 
 sudo apt update
+
 sudo apt install docker.io
+
 Nadat de installatie is voltooid, start je de Docker-service met het volgende commando:
 
 sudo systemctl start docker
+
 Om Docker automatisch te laten starten bij het opstarten, voer je het volgende commando uit:
 
 sudo systemctl enable docker
+
 Om te controleren of Docker correct is geïnstalleerd, voer je het volgende commando uit om de Docker-versie te controleren:
 
 docker --version
