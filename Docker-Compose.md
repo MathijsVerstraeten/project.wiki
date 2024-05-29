@@ -6,3 +6,29 @@ Met Docker Compose kun je:
 * Netwerken tussen containers automatisch configureren.
 * Omgevingsvariabelen beheren en doorgeven aan containers.
 * Volumes delen tussen containers.
+
+`version: '3.8'
+
+services:
+  web:
+    image: nginx:latest
+    ports:
+      - "8080:80"
+    volumes:
+      - ./html:/usr/share/nginx/html
+    depends_on:
+      - db
+
+  db:
+    image: mysql:5.7
+    environment:
+      MYSQL_ROOT_PASSWORD: example
+      MYSQL_DATABASE: testdb
+      MYSQL_USER: user
+      MYSQL_PASSWORD: password
+    volumes:
+      - db_data:/var/lib/mysql
+
+volumes:
+  db_data:
+`
