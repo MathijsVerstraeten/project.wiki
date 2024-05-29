@@ -38,4 +38,4 @@ Docker-documentatie: De officiële Docker-documentatie bevat uitgebreide install
 
 GitHub Issues: Als je een specifiek probleem ondervindt met Docker of Docker Desktop, kun je de GitHub-repository's van Docker bekijken en controleren of het probleem al is gerapporteerd in de issues-sectie. Hier kun je ook nieuwe problemen indienen als je er nog geen ziet die overeenkomt met jouw probleem. De belangrijkste repositories zijn docker/docker en docker/for-desktop.
 
-Communitykanalen: Naast de bovengenoemde bronnen zijn er ook Docker-gemeenschappen op platforms zoals Reddit, Discord en andere sociale media. Deze gemeenschappen kunnen een waardevolle bron van ondersteuning en informatie zijn.
+Communitykanalen: Verder zijn er ook Docker-gemeenschappen op platforms zoals Reddit, Discord en andere sociale media.
