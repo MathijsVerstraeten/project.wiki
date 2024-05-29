@@ -10,9 +10,13 @@ Met Docker Compose kun je:
 `version: '3.8'
 
 services:
+
   web:
+
     image: nginx:latest
+
     ports:
+
       - "8080:80"
     volumes:
       - ./html:/usr/share/nginx/html
