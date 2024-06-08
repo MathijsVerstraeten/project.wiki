@@ -7,4 +7,6 @@ Met Docker Compose kun je:
 * Omgevingsvariabelen beheren en doorgeven aan containers.
 * Volumes delen tussen containers.
 
+Voorbeeld docker-compose.yml bestand:
+
 ![Schermafbeelding 2024-06-09 011402](https://github.com/MathijsVerstraeten/project/assets/119844372/2240d768-beb1-46a0-a0d7-aa5bf36a6b27)
