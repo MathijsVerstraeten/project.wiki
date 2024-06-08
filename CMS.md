@@ -6,3 +6,6 @@ Belangrijkste Concepten van Drupal:
 * Editors: Drupal biedt zowel een makkelijk te gebruiken WYSIWYG-editor als meer geavanceerde content editing opties.
 * Achterliggende Programmeertaal: Drupal is geschreven in PHP.
 * Populaire Websites: Onder andere de officiële website van de Universiteit van Oxford, Tesla en die van NASA zijn gemaakt met Drupal.
+
+
+/////
