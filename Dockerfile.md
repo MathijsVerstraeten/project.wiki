@@ -8,7 +8,7 @@ Hier is een voorbeeld Dockerfile voor het bouwen van een eenvoudige webserver me
 
 * FROM nginx
 
-* * Deze instructie specificeert de basisimage die gebruikt zal worden. In dit geval is dat de nieuwste versie van Nginx.
+  * Deze instructie specificeert de basisimage die gebruikt zal worden. In dit geval is dat de nieuwste versie van Nginx.
 
 * COPY . /usr/share/nginx/html
 
