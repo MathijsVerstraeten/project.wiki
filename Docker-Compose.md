@@ -7,43 +7,4 @@ Met Docker Compose kun je:
 * Omgevingsvariabelen beheren en doorgeven aan containers.
 * Volumes delen tussen containers.
 
-`version: '3.8'
-
-services:
-
-  web:
-
-    image: nginx:latest
-
-    ports:
-
-      - "8080:80"
-
-    volumes:
-      - ./html:/usr/share/nginx/html
-    depends_on:
-
-      - db
-
-  db:
-
-    image: mysql:5.7
-
-    environment:
-
-      MYSQL_ROOT_PASSWORD: example
-
-      MYSQL_DATABASE: testdb
-
-      MYSQL_USER: user
-
-      MYSQL_PASSWORD: password
-
-    volumes:
-
-      - db_data:/var/lib/mysql
-
-volumes:
-
-  db_data:
-`
+![Schermafbeelding 2024-06-09 011402](https://github.com/MathijsVerstraeten/project/assets/119844372/2240d768-beb1-46a0-a0d7-aa5bf36a6b27)
