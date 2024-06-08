@@ -12,12 +12,12 @@ Hier is een voorbeeld Dockerfile voor het bouwen van een eenvoudige webserver me
 
 * COPY . /usr/share/nginx/html
 
-* * Deze instructie kopieert alle bestanden en directories uit de huidige directory op je host naar de Nginx webroot directory in de container (/usr/share/nginx/html).
+  * Deze instructie kopieert alle bestanden en directories uit de huidige directory op je host naar de Nginx webroot directory in de container (/usr/share/nginx/html).
 
 * EXPOSE 80
 
-* * Deze instructie informeert Docker dat de container de poort 80 zal gebruiken om TCP-verbindingen te maken.
+  * Deze instructie informeert Docker dat de container de poort 80 zal gebruiken om TCP-verbindingen te maken.
 
 * CMD ["nginx", "-g", "daemon off;"]
 
-* * Deze instructie specificeert het commando dat moet worden uitgevoerd wanneer de container wordt gestart. In dit geval start het Nginx in de voorgrond (daemon off), zodat het proces in de container blijft draaien.
+  * Deze instructie specificeert het commando dat moet worden uitgevoerd wanneer de container wordt gestart. In dit geval start het Nginx in de voorgrond (daemon off), zodat het proces in de container blijft draaien.
