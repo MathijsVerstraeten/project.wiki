@@ -24,13 +24,13 @@ Drupal is een open-source content management systeem (CMS) dat wordt gebruikt om
 
 **CV Stappen**:
 
-Structure > Content types > Add content type (Deze CV noemen)
+* Structure > Content types > Add content type (Deze CV noemen)
 
-Content > Add content > CV (Hier content in plaatsen bv. de info voor in de contactpagina)
+* Content > Add content > CV (Hier content in plaatsen bv. de info voor in de contactpagina)
 
+* Structure > Menu > Add Menu (Nieuw menu aanmaken voor de pagina's in de zijbalk)
 
-
-
+* Structure > Block Layout > Place Block (Block plaatsen op de plaats waar je wilt)
 
 
 **Screenshots**:
