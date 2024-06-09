@@ -16,4 +16,5 @@ Clone het Docker Drupal repository naar je lokale machine: git clone https://git
 Navigeer naar de gekloonde directory: cd drupal
 Start Drupal met behulp van Docker Compose: docker-compose up -d
 Ga naar http://localhost in je webbrowser om de Drupal installatiepagina te openen en voltooi de installatie.
+
 /////
