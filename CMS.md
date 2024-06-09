@@ -10,11 +10,10 @@ Drupal is een open-source content management systeem (CMS) dat wordt gebruikt om
 
 **Opstart-instructies**:
 
-Opstarten van Drupal via Docker:
-Zorg ervoor dat Docker is geïnstalleerd op je systeem.
-Clone het Docker Drupal repository naar je lokale machine: git clone https://github.com/docker-library/drupal.git
-Navigeer naar de gekloonde directory: cd drupal
-Start Drupal met behulp van Docker Compose: docker-compose up -d
-Ga naar http://localhost in je webbrowser om de Drupal installatiepagina te openen en voltooi de installatie.
+* Zorg ervoor dat Docker is geïnstalleerd op je systeem.
+* Clone het Docker Drupal repository naar je lokale machine: git clone https://github.com/docker-library/drupal.git
+* Navigeer naar de gekloonde directory: cd drupal
+* Start Drupal met behulp van Docker Compose: docker-compose up -d
+* Ga naar http://localhost in je webbrowser om de Drupal installatiepagina te openen en voltooi de installatie.
 
 /////
