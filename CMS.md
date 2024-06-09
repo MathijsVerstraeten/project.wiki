@@ -22,7 +22,7 @@ Drupal is een open-source content management systeem (CMS) dat wordt gebruikt om
 
 [Docker](https://docs.docker.com/)
 
-/////
+**Screenshots**:
 
 ![Schermafbeelding 2024-06-09 194327](https://github.com/MathijsVerstraeten/project/assets/119844372/776fcb3a-f96b-41d3-8908-cf9e3183a107)
 
