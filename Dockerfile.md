@@ -8,7 +8,7 @@ Hier is een voorbeeld Dockerfile voor het bouwen van een eenvoudige webserver me
 
 * FROM nginx
 
-  * Deze instructie specificeert de basisimage die gebruikt zal worden. In dit geval is dat de nieuwste versie van Nginx.
+  * Deze instructie specificeert de basis-image die gebruikt zal worden. Hier de nieuwste versie van Nginx.
 
 * COPY . /usr/share/nginx/html
 
@@ -16,7 +16,7 @@ Hier is een voorbeeld Dockerfile voor het bouwen van een eenvoudige webserver me
 
 * EXPOSE 80
 
-  * Deze instructie informeert Docker dat de container de poort 80 zal gebruiken om TCP-verbindingen te maken.
+  * Deze instructie informeert Docker dat de container poort 80 zal gebruiken om TCP-verbindingen te maken.
 
 * CMD ["nginx", "-g", "daemon off;"]
 
