@@ -16,4 +16,10 @@ Drupal is een open-source content management systeem (CMS) dat wordt gebruikt om
 * Start Drupal met behulp van Docker Compose: docker-compose up -d
 * Ga naar http://localhost in je webbrowser om de Drupal installatiepagina te openen en voltooi de installatie.
 
+**Hulpbronnen**:
+
+[Drupal](https://www.drupal.org/documentation)
+
+[Docker](https://docs.docker.com/)
+
 /////
